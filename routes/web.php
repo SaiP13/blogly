@@ -1,6 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PostController;
+use App\Http\Controllers\CommentController;
+use App\Http\Controllers\LikeController;
 
 /*
 |--------------------------------------------------------------------------
@@ -13,6 +16,29 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [PostController::class, 'index'])->name('home');
+
+Route::resource('posts', PostController::class)->middleware('auth');
+Route::post('comments', [CommentController::class, 'store'])->name('comments.store')->middleware('auth');
+Route::delete('comments/{comment}', [CommentController::class, 'destroy'])->name('comments.destroy')->middleware('auth');
+Route::post('likes', [LikeController::class, 'store'])->name('likes.store')->middleware('auth');
+Route::delete('likes/{like}', [LikeController::class, 'destroy'])->name('likes.destroy')->middleware('auth');
+
+// Profile routes
+Route::get('profile/edit', [App\Http\Controllers\ProfileController::class, 'edit'])->name('profile.edit')->middleware('auth');
+Route::put('profile/update', [App\Http\Controllers\ProfileController::class, 'update'])->name('profile.update')->middleware('auth');
+
+// Static pages
+Route::get('privacy-policy', function () {
+    return view('pages.privacy');
+})->name('privacy');
+
+Route::get('terms-of-service', function () {
+    return view('pages.terms');
+})->name('terms');
+
+Route::get('contact-us', function () {
+    return view('pages.contact');
+})->name('contact');
+
+Auth::routes();
