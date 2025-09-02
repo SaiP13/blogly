@@ -9,6 +9,13 @@
 
 **Blogly** is a modern, feature-rich blogging platform built with Laravel that allows users to write, share, and inspire others with their stories. It provides a clean, responsive interface for both writers and readers to connect and engage with content.
 
+### 🖼️ Application Screenshots
+
+<div align="center">
+  <img src="public/sample/home.png" alt="Blogly Home Page" width="800" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <p><em>🏠 Home Page - Browse all active blog posts</em></p>
+</div>
+
 ### ✨ Key Features
 
 - 🚀 **Modern UI/UX**: Beautiful, responsive design with gradient themes
@@ -23,6 +30,14 @@
 - 📊 **Post Status Management**: Control post visibility (Active/Inactive)
 - 🖼️ **Image Management**: Upload and manage blog images
 - 🔒 **Privacy Controls**: Manage post visibility and access
+
+### 🔐 User Authentication
+
+<div align="center">
+  <img src="public/sample/signup.png" alt="Blogly Sign Up Page" width="400" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <img src="public/sample/login.png" alt="Blogly Login Page" width="400" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <p><em>🔐 User Registration & Login - Secure authentication system</em></p>
+</div>
 
 ## 👨‍💻 Author
 
@@ -168,6 +183,35 @@ php artisan serve
    - Edit existing posts
    - Toggle post status (Active/Inactive)
    - Delete posts if needed
+
+### 📝 Blog Creation & Management
+
+<div align="center">
+  <img src="public/sample/add-blog.png" alt="Blogly Add Blog Page" width="800" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <p><em>✍️ Create New Blog Post - Rich text editor with image upload</em></p>
+</div>
+
+### 👤 User Profile Management
+
+<div align="center">
+  <img src="public/sample/myprofile.png" alt="Blogly Profile Page" width="400" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <p><em>👤 User Profile - Manage personal information and avatar</em></p>
+</div>
+
+### 💬 Comments & Engagement
+
+<div align="center">
+  <img src="public/sample/comments.png" alt="Blogly Comments System" width="800" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <p><em>💬 Comments System - Engage with readers and build community</em></p>
+</div>
+
+### 📄 Additional Pages
+
+<div align="center">
+  <img src="public/sample/contact-us.png" alt="Blogly Contact Page" width="400" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <img src="public/sample/privacy.png" alt="Blogly Privacy Policy" width="400" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: 10px;">
+  <p><em>📄 Contact Us & Privacy Policy - Professional pages for user trust</em></p>
+</div>
 
 ### For Administrators
 

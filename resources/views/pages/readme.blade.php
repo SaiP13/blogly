@@ -33,6 +33,16 @@
                             <p><strong>Blogly</strong> is a modern, feature-rich blogging platform built with Laravel that allows users to write, share, and inspire others with their stories. It provides a clean, responsive interface for both writers and readers to connect and engage with content.</p>
                         </div>
 
+                        <div class="text-center mb-4">
+                            <h3 style="color: #2c3e50;"><i class="fas fa-images me-2"></i>Application Screenshots</h3>
+                            <div class="row">
+                                <div class="col-12 mb-3">
+                                    <img src="{{ asset('sample/home.png') }}" alt="Blogly Home Page" class="img-fluid rounded shadow" style="max-width: 100%; height: auto;">
+                                    <p class="mt-2 text-muted"><em>🏠 Home Page - Browse all active blog posts</em></p>
+                                </div>
+                            </div>
+                        </div>
+
                         <h2 class="mt-5 mb-4" style="color: #2c3e50;"><i class="fas fa-star me-2"></i>Key Features</h2>
                         <div class="row">
                             <div class="col-md-6 mb-3">
@@ -234,6 +244,64 @@ php artisan serve</code></pre>
                                 <li>Create and manage your own blog posts</li>
                                 <li>Upload images and customize your profile</li>
                             </ul>
+                        </div>
+
+                        <h2 class="mt-5 mb-4" style="color: #2c3e50;"><i class="fas fa-images me-2"></i>More Screenshots</h2>
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="card">
+                                    <img src="{{ asset('sample/signup.png') }}" class="card-img-top" alt="Sign Up Page">
+                                    <div class="card-body">
+                                        <h5 class="card-title">🔐 User Registration</h5>
+                                        <p class="card-text">Secure user registration with validation</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="card">
+                                    <img src="{{ asset('sample/login.png') }}" class="card-img-top" alt="Login Page">
+                                    <div class="card-body">
+                                        <h5 class="card-title">🔑 User Login</h5>
+                                        <p class="card-text">Clean and secure login interface</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="card">
+                                    <img src="{{ asset('sample/add-blog.png') }}" class="card-img-top" alt="Add Blog Page">
+                                    <div class="card-body">
+                                        <h5 class="card-title">✍️ Create Blog Post</h5>
+                                        <p class="card-text">Rich text editor with image upload</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="card">
+                                    <img src="{{ asset('sample/myprofile.png') }}" class="card-img-top" alt="Profile Page">
+                                    <div class="card-body">
+                                        <h5 class="card-title">👤 User Profile</h5>
+                                        <p class="card-text">Manage personal information and avatar</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="card">
+                                    <img src="{{ asset('sample/comments.png') }}" class="card-img-top" alt="Comments System">
+                                    <div class="card-body">
+                                        <h5 class="card-title">💬 Comments System</h5>
+                                        <p class="card-text">Engage with readers and build community</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="card">
+                                    <img src="{{ asset('sample/contact-us.png') }}" class="card-img-top" alt="Contact Page">
+                                    <div class="card-body">
+                                        <h5 class="card-title">📞 Contact Us</h5>
+                                        <p class="card-text">Professional contact page</p>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
 
                         <div class="text-center mt-5">
