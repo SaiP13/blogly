@@ -73,7 +73,7 @@
 
 						@if($post->image_path)
 							<div class="mb-4" style="border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
-								<img src="{{ asset('storage/'.$post->image_path) }}" class="img-fluid" alt="Post image" style="width: 100%; height: auto;" itemprop="image">
+								<img src="{{ asset('storage/'.$post->image_path) }}" class="img-fluid" alt="Post image" style="width: 100%; height: auto;" itemprop="image" onerror="this.parentElement.style.display='none';">
 							</div>
 						@endif
 

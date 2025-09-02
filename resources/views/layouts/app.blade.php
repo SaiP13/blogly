@@ -48,10 +48,44 @@
 
     <!-- Scripts -->
     @vite(['resources/sass/app.scss', 'resources/js/app.js'])
+
+    <!-- Custom CSS for Fixed Header -->
+    <style>
+        /* Ensure fixed header works properly */
+        .navbar.fixed-top {
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            z-index: 1030 !important;
+        }
+
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Ensure content doesn't hide behind fixed header */
+        body {
+            padding-top: 0 !important;
+        }
+
+        /* Mobile responsive adjustments */
+        @media (max-width: 768px) {
+            main {
+                padding-top: 70px !important;
+            }
+        }
+
+        /* Ensure dropdown menus appear above other content */
+        .navbar .dropdown-menu {
+            z-index: 1040 !important;
+        }
+    </style>
 </head>
 <body>
     <div id="app">
-        <nav class="navbar navbar-expand-md navbar-dark" style="background: linear-gradient(135deg, #000000 0%, #764ba2 100%) !important; box-shadow: 0 2px 10px rgba(0,0,0,0.1); min-height: 60px;">
+        <nav class="navbar navbar-expand-md navbar-dark fixed-top" style="background: linear-gradient(135deg, #000000 0%, #764ba2 100%) !important; box-shadow: 0 2px 10px rgba(0,0,0,0.1); min-height: 60px; z-index: 1030;">
             <div class="container">
                 <a class="navbar-brand d-flex align-items-center gap-2" href="{{ url('/') }}" title="Blogly - Write. Share. Inspire.">
                     <div class="d-flex flex-column">
@@ -71,12 +105,7 @@
 
                     <!-- Right Side Of Navbar -->
                     <ul class="navbar-nav ms-auto">
-                        <!-- GitHub Profile Link -->
-                        <li class="nav-item me-3">
-                            <a class="nav-link" href="https://github.com/SaiP13" target="_blank" rel="noopener" style="color: #ffffff; font-weight: 500;" title="Visit GitHub Profile">
-                                <i class="fab fa-github" style="font-size: 1.2rem;"></i>
-                            </a>
-                        </li>
+
 
                         <!-- Authentication Links -->
                         @guest
@@ -99,13 +128,13 @@
                             <li class="nav-item dropdown">
                                 <a id="navbarDropdown" class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" v-pre>
                                     @if(Auth::user()->avatar_path)
-                                        <img src="{{ asset('storage/'.Auth::user()->avatar_path) }}" alt="Avatar" class="rounded-circle me-2" width="32" height="32">
+                                        <img src="{{ asset('storage/'.Auth::user()->avatar_path) }}" alt="Avatar" class="rounded-circle me-2" width="32" height="32" style="object-fit: cover; border: 2px solid #ffffff;" onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9InVybCgjZ3JhZGllbnQwX2xpbmVhcl8xXzEpIi8+CjxwYXRoIGQ9Ik0xNiAxMkMxOC4yMDkxIDEyIDIwIDEzLjc5MDkgMjAgMTZDMjAgMTguMjA5MSAxOC4yMDkxIDIwIDE2IDIwQzEzLjc5MDkgMjAgMTIgMTguMjA5MSAxMiAxNkMxMiAxMy43OTA5IDEzLjc5MDkgMTIgMTYgMTJaIiBmaWxsPSJ3aGl0ZSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkaWVudDBfbGluZWFyXzFfMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMzIiIHkyPSIzMiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMDAwMDAwIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzc2NGJhMiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPgo='; this.style.border='2px solid #ffffff';">
                                     @else
-                                        <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center me-2" style="width: 32px; height: 32px;">
+                                        <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center me-2" style="width: 32px; height: 32px; background: linear-gradient(135deg, #000000 0%, #764ba2 100%) !important;">
                                             <i class="fas fa-user text-white" style="font-size: 14px;"></i>
                                         </div>
                                     @endif
-                                    <span style="color: #ffffff; font-weight: 500;">{{ Auth::user()->name }}</span>
+                                    <span style="color: #ffffff; font-weight: 500; text-transform: capitalize;">{{ ucwords(strtolower(Auth::user()->name)) }}</span>
                                 </a>
 
                                 <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
@@ -133,7 +162,7 @@
             </div>
         </nav>
 
-        <main style="padding-top: 0; margin-bottom: 0;">
+        <main style="padding-top: 80px; margin-bottom: 0;">
             @yield('content')
         </main>
 

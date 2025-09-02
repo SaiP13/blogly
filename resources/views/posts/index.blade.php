@@ -47,7 +47,7 @@
 								<h5 class="card-title mb-2" style="color: #333; font-weight: 600; text-transform: uppercase;">{{ $post->title }}</h5>
 								<p class="text-muted mb-3" style="font-size: 0.9rem;">by {{ $post->user->name }} • {{ $post->created_at->diffForHumans() }}</p>
 								@if($post->image_path)
-									<img src="{{ asset('storage/'.$post->image_path) }}" class="img-fluid rounded mb-3" alt="Post image" style="max-height: 300px; object-fit: cover; width: 100%;">
+									<img src="{{ asset('storage/'.$post->image_path) }}" class="img-fluid rounded mb-3" alt="Post image" style="max-height: 300px; object-fit: cover; width: 100%;" onerror="this.style.display='none';">
 								@endif
 								<p class="card-text" style="color: #555; line-height: 1.6;">{{ Str::limit($post->body, 200) }}</p>
 							</div>

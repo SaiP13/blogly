@@ -1,66 +1,281 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Blogly - Modern Blogging Platform
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Blogly Logo](https://img.shields.io/badge/Blogly-Modern%20Blogging-blue?style=for-the-badge&logo=laravel)
+![Laravel](https://img.shields.io/badge/Laravel-10.x-red?style=flat-square&logo=laravel)
+![PHP](https://img.shields.io/badge/PHP-8.2+-blue?style=flat-square&logo=php)
+![MySQL](https://img.shields.io/badge/MySQL-8.0+-orange?style=flat-square&logo=mysql)
 
-## About Laravel
+## 📝 About the Project
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**Blogly** is a modern, feature-rich blogging platform built with Laravel that allows users to write, share, and inspire others with their stories. It provides a clean, responsive interface for both writers and readers to connect and engage with content.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### ✨ Key Features
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- 🚀 **Modern UI/UX**: Beautiful, responsive design with gradient themes
+- 📝 **Rich Blog Creation**: Create and manage blog posts with featured images
+- 🔐 **User Authentication**: Secure registration and login system
+- 👤 **User Profiles**: Customizable user profiles with avatar uploads
+- 💬 **Comments System**: Engage with readers through comments
+- ❤️ **Like System**: Show appreciation for posts
+- 🔍 **SEO-Friendly URLs**: Clean, readable URLs with post slugs
+- 📱 **Mobile Responsive**: Works perfectly on all devices
+- 🎨 **Fixed Navigation**: Always-accessible header navigation
+- 📊 **Post Status Management**: Control post visibility (Active/Inactive)
+- 🖼️ **Image Management**: Upload and manage blog images
+- 🔒 **Privacy Controls**: Manage post visibility and access
 
-## Learning Laravel
+## 👨‍💻 Author
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+**Sai Praveen**  
+*Full Stack Developer & Laravel Enthusiast*
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- 🌐 **GitHub**: [@SaiP13](https://github.com/SaiP13)
+- 📧 **Email**: [Contact via GitHub](https://github.com/SaiP13)
+- 💼 **Portfolio**: [View Projects](https://github.com/SaiP13)
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### About the Developer
 
-## Laravel Sponsors
+Sai Praveen is a passionate full-stack developer with expertise in Laravel, PHP, and modern web technologies. This project showcases his skills in building robust, scalable web applications with clean code architecture and user-focused design.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 🛠️ Technology Stack
 
-### Premium Partners
+- **Backend**: Laravel 10.x
+- **Frontend**: Blade Templates, Bootstrap 5, Font Awesome
+- **Database**: MySQL 8.0+
+- **Server**: Apache/Nginx with PHP 8.2+
+- **Styling**: Custom CSS with gradient themes
+- **Icons**: Font Awesome 6.0
+- **Authentication**: Laravel Breeze
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## 📋 Prerequisites
 
-## Contributing
+Before you begin, ensure you have the following installed:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- **PHP**: 8.2 or higher
+- **Composer**: Latest version
+- **MySQL**: 8.0 or higher
+- **Node.js**: 16.x or higher (for asset compilation)
+- **Web Server**: Apache or Nginx
+- **Git**: For version control
 
-## Code of Conduct
+## 🚀 Installation Guide
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Step 1: Clone the Repository
 
-## Security Vulnerabilities
+```bash
+git clone https://github.com/SaiP13/blogly.git
+cd blogly
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Step 2: Install Dependencies
 
-## License
+```bash
+# Install PHP dependencies
+composer install
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# Install Node.js dependencies
+npm install
+```
+
+### Step 3: Environment Configuration
+
+```bash
+# Copy environment file
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+```
+
+### Step 4: Database Setup
+
+1. **Create Database**:
+   ```sql
+   CREATE DATABASE blogly;
+   ```
+
+2. **Configure Database** in `.env`:
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=blogly
+   DB_USERNAME=your_username
+   DB_PASSWORD=your_password
+   ```
+
+3. **Run Migrations**:
+   ```bash
+   php artisan migrate
+   ```
+
+### Step 5: Storage Setup
+
+```bash
+# Create storage link for file uploads
+php artisan storage:link
+
+# Set proper permissions (Linux/Mac)
+chmod -R 755 storage/
+chmod -R 755 bootstrap/cache/
+```
+
+### Step 6: Asset Compilation
+
+```bash
+# Compile assets for development
+npm run dev
+
+# Or for production
+npm run build
+```
+
+### Step 7: Start the Application
+
+```bash
+# Start Laravel development server
+php artisan serve
+
+# Or configure your web server to point to the public directory
+```
+
+## 🌐 Access the Application
+
+- **Local Development**: http://127.0.0.1:8000
+- **Production**: Configure your domain to point to the `public` directory
+
+## 📖 How to Use Blogly
+
+### For Readers
+
+1. **Browse Posts**: Visit the home page to see all active blog posts
+2. **Read Content**: Click on any post to read the full content
+3. **Engage**: Like posts and leave comments (requires registration)
+4. **Share**: Use social sharing buttons to share interesting posts
+
+### For Writers
+
+1. **Register/Login**: Create an account or log in to existing account
+2. **Create Posts**: 
+   - Click "Write Blog" or navigate to `/posts/create`
+   - Add title, content, and optional featured image
+   - Posts are automatically set to "Active" status
+3. **Manage Profile**: 
+   - Upload avatar image
+   - Update personal information
+   - Manage account settings
+4. **Post Management**:
+   - Edit existing posts
+   - Toggle post status (Active/Inactive)
+   - Delete posts if needed
+
+### For Administrators
+
+1. **User Management**: Monitor user registrations and activity
+2. **Content Moderation**: Review and manage all posts
+3. **System Maintenance**: Monitor logs and system health
+
+## 🗂️ Project Structure
+
+```
+blogly/
+├── app/
+│   ├── Http/Controllers/     # Application controllers
+│   ├── Models/              # Eloquent models
+│   └── ...
+├── database/
+│   ├── migrations/          # Database migrations
+│   └── seeders/            # Database seeders
+├── resources/
+│   ├── views/              # Blade templates
+│   ├── css/               # Stylesheets
+│   └── js/                # JavaScript files
+├── routes/
+│   └── web.php            # Web routes
+├── storage/
+│   └── app/public/        # File uploads
+└── public/
+    └── storage/           # Symlinked storage
+```
+
+## 🔧 Configuration
+
+### File Upload Settings
+
+- **Max File Size**: 2MB for images
+- **Supported Formats**: JPG, PNG, GIF
+- **Storage Location**: `storage/app/public/posts/` and `storage/app/public/avatars/`
+
+### Post Status System
+
+- **Active (1)**: Posts visible to public
+- **Inactive (0)**: Posts hidden from public (return 404)
+
+### URL Structure
+
+- **Home**: `/`
+- **Blog Posts**: `/blog/{slug}`
+- **Create Post**: `/posts/create` (authenticated)
+- **Edit Post**: `/posts/{id}/edit` (authenticated)
+- **Profile**: `/profile/edit` (authenticated)
+
+## 🚨 Troubleshooting
+
+### Common Issues
+
+1. **Storage Link Issues**:
+   ```bash
+   # Remove and recreate storage link
+   rm -rf public/storage
+   php artisan storage:link
+   ```
+
+2. **Permission Issues**:
+   ```bash
+   # Set proper permissions
+   chmod -R 755 storage/
+   chmod -R 755 bootstrap/cache/
+   ```
+
+3. **Database Connection**:
+   - Verify database credentials in `.env`
+   - Ensure MySQL service is running
+   - Check database exists
+
+4. **Image Upload Issues**:
+   - Verify storage link is working
+   - Check file permissions
+   - Ensure upload directory exists
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## 🙏 Acknowledgments
+
+- **Laravel Framework** for providing an excellent foundation
+- **Bootstrap** for responsive UI components
+- **Font Awesome** for beautiful icons
+- **Open Source Community** for inspiration and support
+
+## 📞 Support
+
+If you encounter any issues or have questions:
+
+1. Check the [Issues](https://github.com/SaiP13/blogly/issues) page
+2. Create a new issue with detailed description
+3. Contact the author via GitHub
+
+---
+
+**Made with ❤️ by Sai Praveen**
+
+*Happy Blogging! 🚀*

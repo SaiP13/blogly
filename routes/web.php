@@ -18,7 +18,9 @@ use App\Http\Controllers\LikeController;
 
 Route::get('/', [PostController::class, 'index'])->name('home');
 
-Route::resource('posts', PostController::class)->middleware('auth');
+Route::resource('posts', PostController::class)->middleware('auth')->except(['show']);
+Route::get('blog/{post:slug}', [PostController::class, 'show'])->name('posts.show');
+Route::patch('posts/{post}/toggle-status', [PostController::class, 'toggleStatus'])->name('posts.toggle-status')->middleware('auth');
 Route::post('comments', [CommentController::class, 'store'])->name('comments.store')->middleware('auth');
 Route::delete('comments/{comment}', [CommentController::class, 'destroy'])->name('comments.destroy')->middleware('auth');
 Route::post('likes', [LikeController::class, 'store'])->name('likes.store')->middleware('auth');
@@ -40,5 +42,9 @@ Route::get('terms-of-service', function () {
 Route::get('contact-us', function () {
     return view('pages.contact');
 })->name('contact');
+
+Route::get('readme', function () {
+    return view('pages.readme');
+})->name('readme');
 
 Auth::routes();
